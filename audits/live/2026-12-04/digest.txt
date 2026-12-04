@@ -1,0 +1,54 @@
+Live audit 2026-12-04 on https://emergent.sh (plain checks, no Claude) DRY
+pages 646, hubs 4; pages/hubs with P0/P1: 2; passed (no P0/P1): 644 of 646
+findings P0 1, P1 26, P2 652
+
+by code:
+  P0 A1-http: 1
+  P1 A11-target: 24
+  P1 A7-hub-link: 1
+  P1 A9-console: 1
+  P2 A4-repeat: 3
+  P2 A5-empty-p: 649
+
+console: 1 page(s) with counted console errors (A9-console) (0 ignored by Divit's console exception (2026-10-14/15); in force: clarity.js, bing-uet-clarity-loader, gtm-clarity-loader, clarity-beacon, adwire)
+
+P0 A1-http (1):
+  /ai-landing-page-builder/interactive  (page does not return HTTP 200 (500))
+
+P1 A11-target (24):
+  /ai-website-builder/attorney  (redirect target returns 301, expected 200)
+  /ai-website-builder/automotive  (redirect target returns 301, expected 200)
+  /ai-website-builder/betting  (redirect target returns 301, expected 200)
+  /ai-website-builder/blockchain  (redirect target returns 301, expected 200)
+  /ai-website-builder/charity  (redirect target returns 301, expected 200)
+  /ai-website-builder/cloud-based  (redirect target returns 301, expected 200)
+  /ai-website-builder/conference  (redirect target returns 301, expected 200)
+  /ai-website-builder/contractor  (redirect target returns 301, expected 200 (target of 2 redirect rows))
+  /ai-website-builder/course  (redirect target returns 301, expected 200)
+  /ai-website-builder/custom  (redirect target returns 301, expected 200 (target of 4 redirect rows))
+  /ai-website-builder/dating  (redirect target returns 404, expected 200)
+  /ai-website-builder/dealer  (redirect target returns 301, expected 200 (target of 2 redirect rows))
+  /ai-website-builder/gym  (redirect target returns 301, expected 200)
+  /ai-website-builder/healthcare  (redirect target returns 301, expected 200)
+  /ai-website-builder/hospitality  (redirect target returns 301, expected 200)
+  /ai-website-builder/instant  (redirect target returns 301, expected 200)
+  /ai-website-builder/interactive  (redirect target returns 301, expected 200)
+  /ai-website-builder/lawyer  (redirect target returns 301, expected 200)
+  /ai-website-builder/leadpages  (redirect target returns 404, expected 200)
+  /ai-website-builder/no-code  (redirect target returns 301, expected 200)
+  /ai-website-builder/property  (redirect target returns 301, expected 200 (target of 2 redirect rows))
+  /ai-website-builder/reseller  (redirect target returns 301, expected 200)
+  /ai-website-builder/resume  (redirect target returns 404, expected 200)
+  /ai-website-builder/subscription  (redirect target returns 301, expected 200)
+
+P1 A7-hub-link (1):
+  /ai-form-builder/massage-booking
+
+P1 A9-console (1):
+  /ai-form-builder/massage-booking  (1 console error(s) in Chromium: pageerror: TypeError: c is not a function
+    at 3949 (https://cdn.prod.website-files.com/6a0edf12ef1a8562ed)
+
+resource loads re-tried and loaded (not counted, Divit 2026-11-03): 3 image(s), 7 console network error(s) on 10 page(s)
+clone: fresh checkout of main 1786b1d (GitHub Actions)
+transport errors re-checked: 64; still failing after the re-check: 0
+redirects (Divit 2026-10-26): 843 rows of reports/2026-10-23/redirects-final.csv checked at 2026-12-04 06:38 UTC; findings 24
